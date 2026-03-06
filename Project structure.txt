@@ -1,0 +1,8 @@
+blog-site/
+│
+├── index.html
+├── about.html
+├── contact.html
+├── style.css
+└── images/
+    └── blog.jpg
